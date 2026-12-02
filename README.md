@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/34PluralComplexStandardFormat` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppPluralComplexStandardFormat`](https://github.com/YuZhangWang/CppPluralComplexStandardFormat) |
-| 配套博客 | [Plural Complex Standard Format](https://yuzhang.wang/project-cpp-plural-complex-standard-format/) |
+| 配套博客 | [Plural Complex Standard Format](https://yuzhang.wang/226-cpp-plural-complex-standard-format/) |
 
 ## 目录结构
 
@@ -140,7 +140,7 @@ public:
 
 ## 相关文章
 
-- 博客文章：[Plural Complex Standard Format](https://yuzhang.wang/project-cpp-plural-complex-standard-format/)
+- 博客文章：[Plural Complex Standard Format](https://yuzhang.wang/226-cpp-plural-complex-standard-format/)
 - GitHub 仓库：[CppPluralComplexStandardFormat](https://github.com/YuZhangWang/CppPluralComplexStandardFormat)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
